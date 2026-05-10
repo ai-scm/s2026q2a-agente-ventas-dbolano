@@ -1,0 +1,25 @@
+# Variables de entorno
+.env
+
+# Base de datos
+db/ventas.db
+
+# Entorno virtual
+db/
+venv/
+.venv/
+
+# Outputs generados
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
